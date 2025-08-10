@@ -1,0 +1,109 @@
+@media (max-width:800px) {
+  .encabezado .encabezado__titulo  {
+    margin-top: 10px;
+  }
+
+  .encabezado .encabezado__descripcion {
+    margin: 20px auto 0 auto;
+  }
+
+  .navegacion {
+    margin-top: 50px;
+    padding: 0;
+  }
+
+  .navegacion__item {
+    display: block;
+    width: 90%;
+    max-width: 300px;
+    margin: 10px auto; /* Centrado, margen vertical de 10px */
+    padding: 5px 0;
+    box-sizing: border-box;
+  }
+
+  .navegacion__link {
+    margin-top: 5px;
+  }
+  
+}
+
+/* contacto */
+
+@media (max-width:600px) {
+  .contacto__formulario {
+    width: 95%;
+  }
+
+  .contacto__titulo {
+    padding: 20px 0 0 0;
+  }
+}
+
+/* header */
+
+@media (max-width:690px) {
+  .header__fijo--logo {
+    width: 40px;
+  }
+
+  .navegacion__fija--item {
+    padding: 5px;
+  }
+
+  .contacto__contenido {
+    padding: 10px 0 ;
+  }
+}
+
+/* navegacion fija */
+
+@media (max-width: 1030px) {
+
+  .list__icon {
+    display: block;
+    cursor: pointer;
+  }
+
+  .navegacion__fija--lista {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 60%; /* Cambié de 40% a 60% para evitar scroll */
+    background-color: var(--primary-color-dark);
+    align-items: flex-start;
+    justify-content: flex-start;
+    height: 0; 
+    overflow: hidden;
+    transition: all 0.6s ease;
+    box-sizing: border-box;
+  }
+
+  .menu__amburguesa:checked + .navegacion__fija--lista {
+    height: fit-content;
+  }
+    
+  .navegacion__fija--item {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    text-align: left; 
+    box-sizing: border-box;
+  }
+
+  .navegacion__fija--link {
+    padding: 0;
+    padding: 16px;
+    display: block;
+    color: var(--primary-color) !important;
+    text-align: left;
+    font-family: "CreatoDisplay-Black"!important;
+    transition: all 0.5s ease;
+  }
+
+  .navegacion__fija--link:hover {
+    border-bottom: 0 solid transparent!important;
+    transform: translateY(0px)!important;
+    color: var(--secundary-color)!important;
+    text-decoration: underline;
+  }
+}

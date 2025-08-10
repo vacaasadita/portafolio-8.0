@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+.header__fijo {
+  background-color: var(--primary-color);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  z-index: 100;
+  box-shadow: 0 0 15px var(--primary-color-dark);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.header__fijo--marca {
+  display: flex;
+  align-items: center;
+}
+
+.header__fijo--logo {
+  width: clamp(30px, 13vw, 40px);
+  margin: 5px 15px;
+}
+
+.header__fijo--nombre {
+  color: var(--primary-color-dark);
+  font-family: "Batmfa",sans-serif;
+  font-size: clamp(1rem,5vw,2rem);
+}
+
+.header__fijo--navegacion {
+  border-radius: 10px;
+}
+
+.navegacion__fija--lista {
+  list-style: none;
+  display: inline-block;
+  padding: 0; 
+  margin: 0;
+  margin-bottom: 5px;
+}
+
+.navegacion__fija--item {
+  display: inline-block;
+  border-right: 1px solid var(--primary-color-dark);
+  padding: 0 clamp(0px,3vw,20px);
+  transition: all 0.5s ease;
+}
+
+.navegacion__fija--item:last-child {
+  border-right: none;
+}
+
+.navegacion__fija--link {
+  display: block;
+  color: var(--secundary-color-dark);
+  text-decoration: none;
+  font-family: "CreatoDisplay-Light",'Times New Roman', Times, serif;
+  text-transform: uppercase;
+  transition: all .3s ease;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  margin: 0 30px;
+  letter-spacing: 3px;
+  font-family: "CreatoDisplay-Light",'Courier New', Courier, monospace;
+}
+
+.navegacion__fija--link:hover {
+  border-bottom: 2px solid var(--secundary-color-dark);
+  border-radius: 0 0 5px 5px;
+  transform: scale(1.05) translateY(5px);
+}
+
+.navegacion__fija--link:last-child {
+  margin: 0;
+}
+
+.contanto__fijo--WhatsApp {
+  position: fixed;
+  bottom: 30vh;
+  left: 0;
+  height: 45px;
+  width: 45px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  border: 2px solid #25d366;
+  border-radius: 0 25px 25px 0;
+  box-shadow: 0 0 15px #25d366;
+  transition: all ease 1s;
+  text-decoration: none;
+  cursor: url(../img/cursor__pointer.webp);
+  z-index: 500;
+}
+
+.contanto__fijo--WhatsApp:hover {
+  transform: translate(-5px, -10px);
+  width: 185px;
+}
+
+.fijo__WhatsApp--icon {
+  width: 40px;
+  padding: 5px;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+} 
+
+.fijo__WhatsApp--link {
+  text-decoration: none;
+  color: #034b1d;
+  font-family: sans-serif;
+  font-weight: bolder;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1s ease;
+  transition-delay: .7s;
+  cursor: url(../img/cursor__pointer.webp) pointer;
+}
+
+.contanto__fijo--WhatsApp:hover .fijo__WhatsApp--link {
+  opacity: 1;
+  visibility: visible;
+}
+
+.contanto__fijo--WhatsApp:not(:hover) .fijo__WhatsApp--link {
+  transition: opacity 0s ease;
+}

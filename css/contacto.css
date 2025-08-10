@@ -1,0 +1,113 @@
+.contacto {
+  box-sizing: border-box;
+  background-color: var(--secundary-color);
+  margin: 0;
+  box-sizing: border-box;
+  padding-bottom: 30px;
+  padding-top: calc(100vh / 5);
+}
+
+.contacto__contenido {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.contacto__formulario {
+  background-color: transparent;
+  max-width: 500px;
+  margin: auto;
+  box-shadow: 0 0 7px var(--secundary-color-dark);
+  border-radius: 20px;
+}
+
+.formulario__grupo {
+  padding: 4px 3.5px;
+}
+
+.formulario__input, .formulario__textarea {
+  min-width: 100%;
+  box-sizing: border-box;
+  padding: 3px 6px;
+  border: 1px solid var(--primary-color-dark);
+  box-shadow: 0 0 5px #0002;
+  background-color: transparent;
+  border-radius: 4px;
+  color: #ddd;
+  margin-bottom: 10px;
+}
+
+.formulario__input::placeholder, .formulario__textarea::placeholder {
+  color: var(--primary-color-dark);
+}
+
+.formulario__input:focus, .formulario__textarea:focus {
+  background-color: transparent;
+  outline: none;
+  color: #999;
+  font-size: 1rem;
+}
+
+.formulario__textarea {
+  min-height: 100%;
+  resize: none;
+  font-family: sans-serif;
+}
+
+.formulario__label {
+  font-size: clamp(0.8rem,5vw,1.3rem);
+  color: var(--secundary-color-dark);
+}
+
+.formulario {
+  border-radius: 10px;
+  border: 1px solid #666;
+  padding: 10px;
+  margin: 15px;
+}
+
+.formulario__legend {
+  padding: 0 6px;
+  background-color: var(--secundary-color-dark);
+  border-radius: 10px;
+  text-align: center;
+  padding: 5px;
+  font-size: clamp(0.8rem, 5vw, 1.3rem);
+  color: var(--secundary-color);
+  font-weight: bolder;
+}
+
+.formulario__boton {
+  display: block;
+  margin: auto;
+  padding: 5px 15px;
+  font-size: clamp(1rem,3.5vw,1.3rem);
+  border-radius: 10px;
+  outline: none;
+  background-color: var(--primary-color);
+  color: var(--secundary-color-dark);
+  text-transform: uppercase;
+  font-family: "CreatoDisplay-Light";
+}
+
+.formulario__boton:hover {
+  background-color: var(--primary-color-dark);
+  font-weight: bold;
+  color: var(--primary-color);
+  cursor: url(../img/cursor__pointer.webp) ,pointer;
+  font-family: "CreatoDisplay-Black";
+} 
+
+.menu__amburguesa {
+  display: none;
+}
+
+.list__icon {
+  display: none;
+  color: var(--secundary-color-dark);
+}
+
+.footer__icon {
+  color: var(--secundary-color-dark);
+  margin-left: 20px;
+}
